@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+field_mapping.json
+emails.csv
+attachments/
+.env
+.vscode/
